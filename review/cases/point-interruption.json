@@ -1,0 +1,8 @@
+{
+  "topic": "Point",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Extend only the index finger",
+  "expect": "The selected mapping is 1",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
