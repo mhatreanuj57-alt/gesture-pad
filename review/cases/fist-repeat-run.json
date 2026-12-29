@@ -1,0 +1,8 @@
+{
+  "topic": "Fist",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Simulate a closed fist without a pinch",
+  "expect": "The selected mapping is Ctrl",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
