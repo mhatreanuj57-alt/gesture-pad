@@ -1,0 +1,8 @@
+{
+  "topic": "Priority",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Present overlapping pinch and point candidates",
+  "expect": "Pinch takes priority",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
