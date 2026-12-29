@@ -1,0 +1,8 @@
+{
+  "topic": "Point",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Extend only the index finger",
+  "expect": "The selected mapping is 1",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
