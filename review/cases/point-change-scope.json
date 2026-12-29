@@ -1,0 +1,8 @@
+{
+  "topic": "Point",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Extend only the index finger",
+  "expect": "The selected mapping is 1",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
