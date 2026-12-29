@@ -1,0 +1,8 @@
+{
+  "topic": "Peace",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Raise index and middle fingers without a pinch",
+  "expect": "The selected mapping is Enter",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
