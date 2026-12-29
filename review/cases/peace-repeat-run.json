@@ -1,0 +1,8 @@
+{
+  "topic": "Peace",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Raise index and middle fingers without a pinch",
+  "expect": "The selected mapping is Enter",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
