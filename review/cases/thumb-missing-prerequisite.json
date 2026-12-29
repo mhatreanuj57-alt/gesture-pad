@@ -1,0 +1,8 @@
+{
+  "topic": "Thumb",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Present the thumbs-up fixture",
+  "expect": "The selected mapping is Volume up",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
