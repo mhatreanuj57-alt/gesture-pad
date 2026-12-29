@@ -1,0 +1,8 @@
+{
+  "topic": "Peace",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Raise index and middle fingers without a pinch",
+  "expect": "The selected mapping is Enter",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
