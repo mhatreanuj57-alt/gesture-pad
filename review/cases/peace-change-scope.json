@@ -1,0 +1,8 @@
+{
+  "topic": "Peace",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Raise index and middle fingers without a pinch",
+  "expect": "The selected mapping is Enter",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
