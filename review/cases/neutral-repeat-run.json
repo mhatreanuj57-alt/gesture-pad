@@ -1,0 +1,8 @@
+{
+  "topic": "Neutral",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Simulate an open palm",
+  "expect": "No action is emitted",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
