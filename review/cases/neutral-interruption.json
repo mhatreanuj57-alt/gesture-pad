@@ -1,0 +1,8 @@
+{
+  "topic": "Neutral",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Simulate an open palm",
+  "expect": "No action is emitted",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
