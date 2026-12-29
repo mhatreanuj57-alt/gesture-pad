@@ -1,0 +1,8 @@
+{
+  "topic": "Fist",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Simulate a closed fist without a pinch",
+  "expect": "The selected mapping is Ctrl",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
