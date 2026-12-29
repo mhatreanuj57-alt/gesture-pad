@@ -1,0 +1,8 @@
+{
+  "topic": "Peace",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Raise index and middle fingers without a pinch",
+  "expect": "The selected mapping is Enter",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
