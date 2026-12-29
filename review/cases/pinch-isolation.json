@@ -1,0 +1,8 @@
+{
+  "topic": "Pinch",
+  "setup": "Synthetic landmark sequences and a mock key sink with system key output disabled",
+  "exercise": "Simulate a thumb-index gap at 20 percent of palm width",
+  "expect": "The selected mapping is Space",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
