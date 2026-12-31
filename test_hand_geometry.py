@@ -26,3 +26,9 @@ def test_preserve_a_point_after_scaling():
 def test_preserve_a_fist_after_translation():
     points = [(x + 10, y - 10, z) for x, y, z in hand()]
     assert classify(points) == "fist"
+
+
+def test_distinguish_thumb_extension_from_a_fist():
+    points = hand()
+    points[4] = (-1, 0, 0)
+    assert classify(points) == "thumbs_up"
