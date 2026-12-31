@@ -30,3 +30,8 @@ def test_recognize_two_raised_fingers():
 def test_recognize_four_raised_fingers():
     points = hand(8, 12, 16, 20)
     assert classify(points) == "open_palm"
+
+
+def test_reject_an_isolated_ring_finger():
+    points = hand(16)
+    assert classify(points) == "unknown"
