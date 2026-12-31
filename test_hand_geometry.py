@@ -21,3 +21,8 @@ def test_prefer_pinch_over_peace():
 def test_preserve_a_point_after_scaling():
     points = [(x * 5, y * 5, z) for x, y, z in hand(8)]
     assert classify(points) == "point"
+
+
+def test_preserve_a_fist_after_translation():
+    points = [(x + 10, y - 10, z) for x, y, z in hand()]
+    assert classify(points) == "fist"
