@@ -32,3 +32,9 @@ def test_distinguish_thumb_extension_from_a_fist():
     points = hand()
     points[4] = (-1, 0, 0)
     assert classify(points) == "thumbs_up"
+
+
+def test_handle_coincident_wrist_and_palm():
+    points = hand(8)
+    points[9] = points[0]
+    assert classify(points) == "point"
