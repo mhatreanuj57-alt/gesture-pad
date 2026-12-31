@@ -20,3 +20,8 @@ def test_recognize_a_closed_fist():
 def test_recognize_an_isolated_index_finger():
     points = hand(8)
     assert classify(points) == "point"
+
+
+def test_recognize_two_raised_fingers():
+    points = hand(8, 12)
+    assert classify(points) == "peace"
