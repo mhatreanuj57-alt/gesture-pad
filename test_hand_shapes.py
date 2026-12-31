@@ -25,3 +25,8 @@ def test_recognize_an_isolated_index_finger():
 def test_recognize_two_raised_fingers():
     points = hand(8, 12)
     assert classify(points) == "peace"
+
+
+def test_recognize_four_raised_fingers():
+    points = hand(8, 12, 16, 20)
+    assert classify(points) == "open_palm"
