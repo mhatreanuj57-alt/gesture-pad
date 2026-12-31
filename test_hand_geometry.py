@@ -16,3 +16,8 @@ def test_prefer_pinch_over_peace():
     points = hand(8, 12)
     points[4] = points[8]
     assert classify(points) == "pinch"
+
+
+def test_preserve_a_point_after_scaling():
+    points = [(x * 5, y * 5, z) for x, y, z in hand(8)]
+    assert classify(points) == "point"
